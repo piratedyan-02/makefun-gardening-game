@@ -8,6 +8,11 @@ Entry for the make.fun bounty **"Make the best gardening game"**
 ($100, https://make.fun/bounty/best-gardening-game-20261201-2200),
 by @piratedyan-02.
 
+> **Handed-over entry:** this entry is submitted as handed-over files, so it
+> is graded and ranked but ineligible for the $100 prize. It was built
+> locally (no recorded make.fun session / transcript bundle), and wallet
+> signing is done by the user in their own browser.
+
 Tend twenty-four beds through four seasons with one watering can. Plant
 Sunpetals, Ember Carrots and Moonmelons — each loves a different season —
 keep the soil watered, pull the weeds before they choke a bed, and harvest
